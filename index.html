@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Programare Stomatologică</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 40px;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            width: 400px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #aaa;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        label {
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #0073e6;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #005bb5;
+        }
+        #success {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background: #d4f5d0;
+            border: 1px solid #5cb85c;
+            color: #3c763d;
+            border-radius: 5px;
+            text-align: center;
+        }
+    </style>
+
+    <script>
+        function trimite() {
+            document.getElementById("success").style.display = "block";
+        }
+    </script>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Formular Programare</h2>
+
+        <label>Nume:</label>
+        <input type="text" id="nume">
+
+        <label>Prenume:</label>
+        <input type="text" id="prenume">
+
+        <label>Email:</label>
+        <input type="text" id="email">
+
+        <label>Data programării:</label>
+        <input type="date" id="data">
+
+        <label>Ora programării:</label>
+        <input type="time" id="ora">
+
+        <button onclick="trimite()">Trimite</button>
+
+        <div id="success">
+            Programarea a fost înregistrată cu succes!
+        </div>
+    </div>
+</body>
+</html>
